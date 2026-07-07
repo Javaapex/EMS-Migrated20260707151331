@@ -1,0 +1,1310 @@
+{
+  "jobId": "291e9625-5bbb-45b0-af46-f51b2040c1e5",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "SPRING_BOOT_REST_API",
+    "frameworkSignals": {
+      "springBoot": true,
+      "restController": true,
+      "mvcController": false,
+      "uiFramework": null,
+      "hasUi": false,
+      "legacyEnterprise": false,
+      "openApiSpec": null,
+      "springBootPackage": "com.employee.system"
+    },
+    "recommendedFunctionalTools": [
+      "MOCK_MVC"
+    ],
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/api/attendance/",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/{id}",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/employee/{employeeId}/date",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/employee/{employeeId}",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/employee/{employeeId}/range",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/range",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/attendance/{id}",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/attendance/{id}",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/employee/{employeeId}/summary",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/documents/",
+        "source_file": "DocumentController.java",
+        "controller": "DocumentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/documents/employee/{employeeId}",
+        "source_file": "DocumentController.java",
+        "controller": "DocumentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/documents/download/{id}",
+        "source_file": "DocumentController.java",
+        "controller": "DocumentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/documents/{id}",
+        "source_file": "DocumentController.java",
+        "controller": "DocumentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/employees/",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/employees/{id}",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/employees/emp/{employeeId}",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/employees/",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/employees/department/{department}",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/employees/designation/{designation}",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/employees/search",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/employees/{id}",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/employees/{id}/status",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/employees/{id}",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/employees/stats/active-count",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/kpis/",
+        "source_file": "KPIController.java",
+        "controller": "KPIController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/kpis/{id}",
+        "source_file": "KPIController.java",
+        "controller": "KPIController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/kpis/employee/{employeeId}",
+        "source_file": "KPIController.java",
+        "controller": "KPIController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/kpis/active",
+        "source_file": "KPIController.java",
+        "controller": "KPIController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/kpis/frequency/{frequency}",
+        "source_file": "KPIController.java",
+        "controller": "KPIController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/kpis/{id}",
+        "source_file": "KPIController.java",
+        "controller": "KPIController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/kpis/{id}/progress",
+        "source_file": "KPIController.java",
+        "controller": "KPIController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/kpis/{id}",
+        "source_file": "KPIController.java",
+        "controller": "KPIController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/leaves/",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/leaves/{id}/approve",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/leaves/employee/{employeeId}",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/leaves/status/{status}",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/leaves/{id}",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/leaves/employee/{employeeId}/balance/{year}",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/manager-feedback/",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/manager-feedback/{id}",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/manager-feedback/employee/{employeeId}",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/manager-feedback/manager/{managerId}",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/manager-feedback/type/{type}",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/manager-feedback/employee/{employeeId}/category/{category}",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/manager-feedback/{id}",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/manager-feedback/{id}",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/performance-goals/",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/performance-goals/{id}",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/performance-goals/employee/{employeeId}",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/performance-goals/",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/performance-goals/status/{status}",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/performance-goals/{id}",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/performance-goals/{id}/progress",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/performance-goals/{id}",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/performance-reviews/",
+        "source_file": "PerformanceReviewController.java",
+        "controller": "PerformanceReviewController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/performance-reviews/{id}",
+        "source_file": "PerformanceReviewController.java",
+        "controller": "PerformanceReviewController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/performance-reviews/employee/{employeeId}",
+        "source_file": "PerformanceReviewController.java",
+        "controller": "PerformanceReviewController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/performance-reviews/manager/{managerId}",
+        "source_file": "PerformanceReviewController.java",
+        "controller": "PerformanceReviewController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/performance-reviews/period/{period}",
+        "source_file": "PerformanceReviewController.java",
+        "controller": "PerformanceReviewController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/performance-reviews/{id}",
+        "source_file": "PerformanceReviewController.java",
+        "controller": "PerformanceReviewController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/performance-reviews/{id}",
+        "source_file": "PerformanceReviewController.java",
+        "controller": "PerformanceReviewController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/rating-scales/{id}",
+        "source_file": "RatingScaleController.java",
+        "controller": "RatingScaleController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/rating-scales/value/{value}",
+        "source_file": "RatingScaleController.java",
+        "controller": "RatingScaleController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/rating-scales/active",
+        "source_file": "RatingScaleController.java",
+        "controller": "RatingScaleController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/rating-scales/",
+        "source_file": "RatingScaleController.java",
+        "controller": "RatingScaleController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/rating-scales/",
+        "source_file": "RatingScaleController.java",
+        "controller": "RatingScaleController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/rating-scales/{id}",
+        "source_file": "RatingScaleController.java",
+        "controller": "RatingScaleController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/rating-scales/{id}",
+        "source_file": "RatingScaleController.java",
+        "controller": "RatingScaleController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/salary/",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/salary/{id}",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/salary/employee/{employeeId}/month",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/salary/employee/{employeeId}",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/salary/employee/{employeeId}/annual",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/salary/pending",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/salary/paid",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/salary/{id}",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/salary/{id}/pay",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/salary/{id}",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/salary/stats/total-paid",
+        "source_file": "SalaryController.java",
+        "controller": "SalaryController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/self-assessments/",
+        "source_file": "SelfAssessmentController.java",
+        "controller": "SelfAssessmentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/self-assessments/{id}",
+        "source_file": "SelfAssessmentController.java",
+        "controller": "SelfAssessmentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/self-assessments/employee/{employeeId}",
+        "source_file": "SelfAssessmentController.java",
+        "controller": "SelfAssessmentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/self-assessments/period/{period}",
+        "source_file": "SelfAssessmentController.java",
+        "controller": "SelfAssessmentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/self-assessments/status/{status}",
+        "source_file": "SelfAssessmentController.java",
+        "controller": "SelfAssessmentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/self-assessments/{id}",
+        "source_file": "SelfAssessmentController.java",
+        "controller": "SelfAssessmentController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/self-assessments/{id}",
+        "source_file": "SelfAssessmentController.java",
+        "controller": "SelfAssessmentController",
+        "route_type": "rest_api"
+      }
+    ],
+    "uiRoutes": [],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 56168,
+      "baseUrl": "http://localhost:56168"
+    },
+    "_existing_tests_for_validation": {
+      "MOCK_MVC": [
+        "src/test/java/com/employee/system/MigrationSmokeTest.java",
+        "src/test/java/com/employee/system/SystemApplicationTests.java",
+        "src/test/java/com/employee/system/controller/AttendanceControllerTest.java",
+        "src/test/java/com/employee/system/controller/DocumentControllerTest.java",
+        "src/test/java/com/employee/system/controller/EmployeeControllerTest.java",
+        "src/test/java/com/employee/system/controller/KPIControllerTest.java",
+        "src/test/java/com/employee/system/controller/LeaveControllerTest.java",
+        "src/test/java/com/employee/system/controller/ManagerFeedbackControllerTest.java",
+        "src/test/java/com/employee/system/controller/PerformanceGoalControllerTest.java",
+        "src/test/java/com/employee/system/controller/PerformanceReviewControllerTest.java",
+        "src/test/java/com/employee/system/controller/RatingScaleControllerTest.java",
+        "src/test/java/com/employee/system/controller/SalaryControllerTest.java",
+        "src/test/java/com/employee/system/controller/SelfAssessmentControllerTest.java",
+        "src/test/java/com/employee/system/exception/GlobalExceptionHandlerTest.java",
+        "src/test/java/com/employee/system/repository/AttendanceRepositoryTest.java",
+        "src/test/java/com/employee/system/repository/DocumentRepositoryTest.java",
+        "src/test/java/com/employee/system/repository/EmployeeRepositoryTest.java"
+      ]
+    }
+  },
+  "testPlan": {
+    "strategy": "source_analyzed_functional_tests",
+    "planning": {
+      "mode": "deterministic_source_analysis",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v3",
+      "endpointsDetected": 86,
+      "uiRoutesDetected": 0,
+      "pagesAnalyzed": 0,
+      "message": "Generated from deep source analysis: 86 API endpoint(s), 0 UI route(s), 0 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+    },
+    "tests": [
+      {
+        "name": "Spring Boot application context loads (com.employee.system)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/",
+        "expectedStatus": 200,
+        "source_file": "SpringBootApplication",
+        "controller": "com.employee.system"
+      },
+      {
+        "name": "MockMVC: POST /api/attendance/ returns 2xx (AttendanceController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/attendance/",
+        "expectedStatus": 200,
+        "method": "POST",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "MockMVC: GET /api/attendance/{id} returns 2xx (AttendanceController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/attendance/{id}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "MockMVC: GET /api/attendance/employee/{employeeId}/date returns 2xx (AttendanceController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/attendance/employee/{employeeId}/date",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "MockMVC: GET /api/attendance/employee/{employeeId} returns 2xx (AttendanceController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/attendance/employee/{employeeId}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "MockMVC: GET /api/attendance/employee/{employeeId}/range returns 2xx (AttendanceController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/attendance/employee/{employeeId}/range",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "MockMVC: GET /api/attendance/range returns 2xx (AttendanceController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/attendance/range",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "MockMVC: PUT /api/attendance/{id} returns 2xx (AttendanceController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/attendance/{id}",
+        "expectedStatus": 200,
+        "method": "PUT",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "MockMVC: DELETE /api/attendance/{id} returns 2xx (AttendanceController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/attendance/{id}",
+        "expectedStatus": 200,
+        "method": "DELETE",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "MockMVC: GET /api/attendance/employee/{employeeId}/summary returns 2xx (AttendanceController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/attendance/employee/{employeeId}/summary",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "MockMVC: POST /api/documents/ returns 2xx (DocumentController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/documents/",
+        "expectedStatus": 200,
+        "method": "POST",
+        "source_file": "DocumentController.java",
+        "controller": "DocumentController"
+      },
+      {
+        "name": "MockMVC: GET /api/documents/employee/{employeeId} returns 2xx (DocumentController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/documents/employee/{employeeId}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "DocumentController.java",
+        "controller": "DocumentController"
+      },
+      {
+        "name": "MockMVC: GET /api/documents/download/{id} returns 2xx (DocumentController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/documents/download/{id}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "DocumentController.java",
+        "controller": "DocumentController"
+      },
+      {
+        "name": "MockMVC: DELETE /api/documents/{id} returns 2xx (DocumentController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/documents/{id}",
+        "expectedStatus": 200,
+        "method": "DELETE",
+        "source_file": "DocumentController.java",
+        "controller": "DocumentController"
+      },
+      {
+        "name": "MockMVC: POST /api/employees/ returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/",
+        "expectedStatus": 200,
+        "method": "POST",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: GET /api/employees/{id} returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/{id}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: GET /api/employees/emp/{employeeId} returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/emp/{employeeId}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: GET /api/employees/ returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: GET /api/employees/department/{department} returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/department/{department}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: GET /api/employees/designation/{designation} returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/designation/{designation}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: GET /api/employees/search returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/search",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: PUT /api/employees/{id} returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/{id}",
+        "expectedStatus": 200,
+        "method": "PUT",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: PATCH /api/employees/{id}/status returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/{id}/status",
+        "expectedStatus": 200,
+        "method": "PATCH",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: DELETE /api/employees/{id} returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/{id}",
+        "expectedStatus": 200,
+        "method": "DELETE",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: GET /api/employees/stats/active-count returns 2xx (EmployeeController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/employees/stats/active-count",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "EmployeeController.java",
+        "controller": "EmployeeController"
+      },
+      {
+        "name": "MockMVC: POST /api/kpis/ returns 2xx (KPIController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/kpis/",
+        "expectedStatus": 200,
+        "method": "POST",
+        "source_file": "KPIController.java",
+        "controller": "KPIController"
+      },
+      {
+        "name": "MockMVC: GET /api/kpis/{id} returns 2xx (KPIController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/kpis/{id}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "KPIController.java",
+        "controller": "KPIController"
+      },
+      {
+        "name": "MockMVC: GET /api/kpis/employee/{employeeId} returns 2xx (KPIController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/kpis/employee/{employeeId}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "KPIController.java",
+        "controller": "KPIController"
+      },
+      {
+        "name": "MockMVC: GET /api/kpis/active returns 2xx (KPIController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/kpis/active",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "KPIController.java",
+        "controller": "KPIController"
+      },
+      {
+        "name": "MockMVC: GET /api/kpis/frequency/{frequency} returns 2xx (KPIController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/kpis/frequency/{frequency}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "KPIController.java",
+        "controller": "KPIController"
+      },
+      {
+        "name": "MockMVC: PUT /api/kpis/{id} returns 2xx (KPIController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/kpis/{id}",
+        "expectedStatus": 200,
+        "method": "PUT",
+        "source_file": "KPIController.java",
+        "controller": "KPIController"
+      },
+      {
+        "name": "MockMVC: PATCH /api/kpis/{id}/progress returns 2xx (KPIController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/kpis/{id}/progress",
+        "expectedStatus": 200,
+        "method": "PATCH",
+        "source_file": "KPIController.java",
+        "controller": "KPIController"
+      },
+      {
+        "name": "MockMVC: DELETE /api/kpis/{id} returns 2xx (KPIController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/kpis/{id}",
+        "expectedStatus": 200,
+        "method": "DELETE",
+        "source_file": "KPIController.java",
+        "controller": "KPIController"
+      },
+      {
+        "name": "MockMVC: POST /api/leaves/ returns 2xx (LeaveController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/leaves/",
+        "expectedStatus": 200,
+        "method": "POST",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController"
+      },
+      {
+        "name": "MockMVC: PUT /api/leaves/{id}/approve returns 2xx (LeaveController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/leaves/{id}/approve",
+        "expectedStatus": 200,
+        "method": "PUT",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController"
+      },
+      {
+        "name": "MockMVC: GET /api/leaves/employee/{employeeId} returns 2xx (LeaveController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/leaves/employee/{employeeId}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController"
+      },
+      {
+        "name": "MockMVC: GET /api/leaves/status/{status} returns 2xx (LeaveController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/leaves/status/{status}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController"
+      },
+      {
+        "name": "MockMVC: GET /api/leaves/{id} returns 2xx (LeaveController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/leaves/{id}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController"
+      },
+      {
+        "name": "MockMVC: GET /api/leaves/employee/{employeeId}/balance/{year} returns 2xx (LeaveController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/leaves/employee/{employeeId}/balance/{year}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "LeaveController.java",
+        "controller": "LeaveController"
+      },
+      {
+        "name": "MockMVC: POST /api/manager-feedback/ returns 2xx (ManagerFeedbackController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/manager-feedback/",
+        "expectedStatus": 200,
+        "method": "POST",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController"
+      },
+      {
+        "name": "MockMVC: GET /api/manager-feedback/{id} returns 2xx (ManagerFeedbackController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/manager-feedback/{id}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController"
+      },
+      {
+        "name": "MockMVC: GET /api/manager-feedback/employee/{employeeId} returns 2xx (ManagerFeedbackController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/manager-feedback/employee/{employeeId}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController"
+      },
+      {
+        "name": "MockMVC: GET /api/manager-feedback/manager/{managerId} returns 2xx (ManagerFeedbackController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/manager-feedback/manager/{managerId}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController"
+      },
+      {
+        "name": "MockMVC: GET /api/manager-feedback/type/{type} returns 2xx (ManagerFeedbackController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/manager-feedback/type/{type}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController"
+      },
+      {
+        "name": "MockMVC: GET /api/manager-feedback/employee/{employeeId}/category/{category} returns 2xx (ManagerFeedbackController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/manager-feedback/employee/{employeeId}/category/{category}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController"
+      },
+      {
+        "name": "MockMVC: PUT /api/manager-feedback/{id} returns 2xx (ManagerFeedbackController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/manager-feedback/{id}",
+        "expectedStatus": 200,
+        "method": "PUT",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController"
+      },
+      {
+        "name": "MockMVC: DELETE /api/manager-feedback/{id} returns 2xx (ManagerFeedbackController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/manager-feedback/{id}",
+        "expectedStatus": 200,
+        "method": "DELETE",
+        "source_file": "ManagerFeedbackController.java",
+        "controller": "ManagerFeedbackController"
+      },
+      {
+        "name": "MockMVC: POST /api/performance-goals/ returns 2xx (PerformanceGoalController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/performance-goals/",
+        "expectedStatus": 200,
+        "method": "POST",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController"
+      },
+      {
+        "name": "MockMVC: GET /api/performance-goals/{id} returns 2xx (PerformanceGoalController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/performance-goals/{id}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController"
+      },
+      {
+        "name": "MockMVC: GET /api/performance-goals/employee/{employeeId} returns 2xx (PerformanceGoalController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/performance-goals/employee/{employeeId}",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController"
+      },
+      {
+        "name": "MockMVC: GET /api/performance-goals/ returns 2xx (PerformanceGoalController)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/api/performance-goals/",
+        "expectedStatus": 200,
+        "method": "GET",
+        "source_file": "PerformanceGoalController.java",
+        "controller": "PerformanceGoalController"
+      }
+    ]
+  },
+  "generatedFiles": [
+    "mockmvc/GeneratedMockMvcFunctionalTest.java"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "external_validation",
+    "containerRequired": false,
+    "containerAvailable": false,
+    "containerBinary": null,
+    "appStartCommand": "java -jar target/*.jar --server.port=56168",
+    "runnerCommands": [],
+    "baseUrl": "http://localhost:56168",
+    "containerBaseUrl": "http://host.docker.internal:56168",
+    "message": "External validation mode \u2014 the application will be built, started on a dynamic port, and real test runners will execute against the live app."
+  },
+  "execution": {
+    "status": "failed",
+    "message": "External validation (no-server server on http://localhost:56168): 0 tests run, 0 passed, 2 failed.",
+    "startup": {
+      "required": false,
+      "started": false,
+      "server_type": "none"
+    },
+    "runners": [
+      {
+        "tool": "MOCK_MVC",
+        "status": "skipped",
+        "executed": false,
+        "message": "Server not available \u2014 cannot run tests that require a live application",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0
+      },
+      {
+        "tool": "MOCK_MVC",
+        "cmd": [
+          "C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\mvnw.cmd",
+          "-Dtest=GeneratedMockMvcFunctionalTest",
+          "test"
+        ],
+        "exit_code": 1,
+        "timed_out": false,
+        "duration_sec": 9.278,
+        "output": "[INFO] Scanning for projects...\r\n[INFO] \r\n[INFO] ------------------------< com.employee:system >-------------------------\r\n[INFO] Building  0.0.1-SNAPSHOT\r\n[INFO]   from pom.xml\r\n[INFO] --------------------------------[ jar ]---------------------------------\r\n[INFO] \r\n[INFO] --- resources:3.2.0:resources (default-resources) @ system ---\r\n[INFO] Using 'UTF-8' encoding to copy filtered resources.\r\n[INFO] Using 'UTF-8' encoding to copy filtered properties files.\r\n[INFO] Copying 1 resource\r\n[INFO] Copying 0 resource\r\n[INFO] \r\n[INFO] --- compiler:3.10.1:compile (default-compile) @ system ---\r\n[INFO] Changes detected - recompiling the module!\r\n[INFO] Compiling 63 source files to C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\target\\classes\r\n[INFO] -------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n  symbol:   method of(String,int,String,int,String,int)\r\n  location: interface Map\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  6.978 s\r\n[INFO] Finished at: 2026-07-07T15:18:01+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project system: Compilation failure\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n[ERROR]   symbol:   method of(String,int,String,int,String,int)\r\n[ERROR]   location: interface Map\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException",
+        "output_tail": "OR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n  symbol:   method of(String,int,String,int,String,int)\r\n  location: interface Map\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  6.978 s\r\n[INFO] Finished at: 2026-07-07T15:18:01+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project system: Compilation failure\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n[ERROR]   symbol:   method of(String,int,String,int,String,int)\r\n[ERROR]   location: interface Map\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "executed": true,
+        "status": "failed"
+      },
+      {
+        "tool": "MOCK_MVC_EXISTING",
+        "cmd": [
+          "C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\mvnw.cmd",
+          "-Dtest=SystemApplicationTests",
+          "test"
+        ],
+        "exit_code": 1,
+        "timed_out": false,
+        "duration_sec": 8.93,
+        "output": "[INFO] Scanning for projects...\r\n[INFO] \r\n[INFO] ------------------------< com.employee:system >-------------------------\r\n[INFO] Building  0.0.1-SNAPSHOT\r\n[INFO]   from pom.xml\r\n[INFO] --------------------------------[ jar ]---------------------------------\r\n[INFO] \r\n[INFO] --- resources:3.2.0:resources (default-resources) @ system ---\r\n[INFO] Using 'UTF-8' encoding to copy filtered resources.\r\n[INFO] Using 'UTF-8' encoding to copy filtered properties files.\r\n[INFO] Copying 1 resource\r\n[INFO] Copying 0 resource\r\n[INFO] \r\n[INFO] --- compiler:3.10.1:compile (default-compile) @ system ---\r\n[INFO] Changes detected - recompiling the module!\r\n[INFO] Compiling 63 source files to C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\target\\classes\r\n[INFO] -------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n  symbol:   method of(String,int,String,int,String,int)\r\n  location: interface Map\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  6.642 s\r\n[INFO] Finished at: 2026-07-07T15:18:09+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project system: Compilation failure\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n[ERROR]   symbol:   method of(String,int,String,int,String,int)\r\n[ERROR]   location: interface Map\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException",
+        "output_tail": "OR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n  symbol:   method of(String,int,String,int,String,int)\r\n  location: interface Map\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  6.642 s\r\n[INFO] Finished at: 2026-07-07T15:18:09+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project system: Compilation failure\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n[ERROR]   symbol:   method of(String,int,String,int,String,int)\r\n[ERROR]   location: interface Map\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "executed": true,
+        "status": "failed",
+        "test_type": "existing"
+      }
+    ],
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 2,
+    "execution_mode": "external_validation",
+    "base_url": "http://localhost:56168",
+    "server_type": "no-server"
+  },
+  "executionDetails": {
+    "status": "failed",
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 2,
+    "message": "External validation (no-server server on http://localhost:56168): 0 tests run, 0 passed, 2 failed.",
+    "runners": [
+      {
+        "tool": "MOCK_MVC",
+        "status": "skipped",
+        "executed": false,
+        "message": "Server not available \u2014 cannot run tests that require a live application",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0
+      },
+      {
+        "tool": "MOCK_MVC",
+        "cmd": [
+          "C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\mvnw.cmd",
+          "-Dtest=GeneratedMockMvcFunctionalTest",
+          "test"
+        ],
+        "exit_code": 1,
+        "timed_out": false,
+        "duration_sec": 9.278,
+        "output": "[INFO] Scanning for projects...\r\n[INFO] \r\n[INFO] ------------------------< com.employee:system >-------------------------\r\n[INFO] Building  0.0.1-SNAPSHOT\r\n[INFO]   from pom.xml\r\n[INFO] --------------------------------[ jar ]---------------------------------\r\n[INFO] \r\n[INFO] --- resources:3.2.0:resources (default-resources) @ system ---\r\n[INFO] Using 'UTF-8' encoding to copy filtered resources.\r\n[INFO] Using 'UTF-8' encoding to copy filtered properties files.\r\n[INFO] Copying 1 resource\r\n[INFO] Copying 0 resource\r\n[INFO] \r\n[INFO] --- compiler:3.10.1:compile (default-compile) @ system ---\r\n[INFO] Changes detected - recompiling the module!\r\n[INFO] Compiling 63 source files to C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\target\\classes\r\n[INFO] -------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n  symbol:   method of(String,int,String,int,String,int)\r\n  location: interface Map\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  6.978 s\r\n[INFO] Finished at: 2026-07-07T15:18:01+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project system: Compilation failure\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n[ERROR]   symbol:   method of(String,int,String,int,String,int)\r\n[ERROR]   location: interface Map\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException",
+        "output_tail": "OR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n  symbol:   method of(String,int,String,int,String,int)\r\n  location: interface Map\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  6.978 s\r\n[INFO] Finished at: 2026-07-07T15:18:01+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project system: Compilation failure\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n[ERROR]   symbol:   method of(String,int,String,int,String,int)\r\n[ERROR]   location: interface Map\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "executed": true,
+        "status": "failed"
+      },
+      {
+        "tool": "MOCK_MVC_EXISTING",
+        "cmd": [
+          "C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\mvnw.cmd",
+          "-Dtest=SystemApplicationTests",
+          "test"
+        ],
+        "exit_code": 1,
+        "timed_out": false,
+        "duration_sec": 8.93,
+        "output": "[INFO] Scanning for projects...\r\n[INFO] \r\n[INFO] ------------------------< com.employee:system >-------------------------\r\n[INFO] Building  0.0.1-SNAPSHOT\r\n[INFO]   from pom.xml\r\n[INFO] --------------------------------[ jar ]---------------------------------\r\n[INFO] \r\n[INFO] --- resources:3.2.0:resources (default-resources) @ system ---\r\n[INFO] Using 'UTF-8' encoding to copy filtered resources.\r\n[INFO] Using 'UTF-8' encoding to copy filtered properties files.\r\n[INFO] Copying 1 resource\r\n[INFO] Copying 0 resource\r\n[INFO] \r\n[INFO] --- compiler:3.10.1:compile (default-compile) @ system ---\r\n[INFO] Changes detected - recompiling the module!\r\n[INFO] Compiling 63 source files to C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\target\\classes\r\n[INFO] -------------------------------------------------------------\r\n[ERROR] COMPILATION ERROR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n  symbol:   method of(String,int,String,int,String,int)\r\n  location: interface Map\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  6.642 s\r\n[INFO] Finished at: 2026-07-07T15:18:09+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project system: Compilation failure\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n[ERROR]   symbol:   method of(String,int,String,int,String,int)\r\n[ERROR]   location: interface Map\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException",
+        "output_tail": "OR : \r\n[INFO] -------------------------------------------------------------\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n  symbol:   method of(String,int,String,int,String,int)\r\n  location: interface Map\r\n[INFO] 1 error\r\n[INFO] -------------------------------------------------------------\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] BUILD FAILURE\r\n[INFO] ------------------------------------------------------------------------\r\n[INFO] Total time:  6.642 s\r\n[INFO] Finished at: 2026-07-07T15:18:09+05:30\r\n[INFO] ------------------------------------------------------------------------\r\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project system: Compilation failure\r\n[ERROR] C:\\migrations\\migration_job_copies\\eb6d4b17ca1b488884533411aaf867dd-original\\src\\main\\java\\com\\employee\\system\\service\\LeaveService.java:[32,64] error: cannot find symbol\r\n[ERROR]   symbol:   method of(String,int,String,int,String,int)\r\n[ERROR]   location: interface Map\r\n[ERROR] \r\n[ERROR] -> [Help 1]\r\n[ERROR] \r\n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\r\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\r\n[ERROR] \r\n[ERROR] For more information about the errors and possible solutions, please read the following articles:\r\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "executed": true,
+        "status": "failed",
+        "test_type": "existing"
+      }
+    ]
+  }
+}

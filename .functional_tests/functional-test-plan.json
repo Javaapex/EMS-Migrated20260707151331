@@ -1,0 +1,525 @@
+{
+  "strategy": "source_analyzed_functional_tests",
+  "planning": {
+    "mode": "deterministic_source_analysis",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v3",
+    "endpointsDetected": 86,
+    "uiRoutesDetected": 0,
+    "pagesAnalyzed": 0,
+    "message": "Generated from deep source analysis: 86 API endpoint(s), 0 UI route(s), 0 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+    "llmProvider": "groq",
+    "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+  },
+  "tests": [
+    {
+      "name": "Spring Boot application context loads (com.employee.system)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/",
+      "expectedStatus": 200,
+      "source_file": "SpringBootApplication",
+      "controller": "com.employee.system"
+    },
+    {
+      "name": "MockMVC: POST /api/attendance/ returns 2xx (AttendanceController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/attendance/",
+      "expectedStatus": 200,
+      "method": "POST",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "MockMVC: GET /api/attendance/{id} returns 2xx (AttendanceController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/attendance/{id}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "MockMVC: GET /api/attendance/employee/{employeeId}/date returns 2xx (AttendanceController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/attendance/employee/{employeeId}/date",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "MockMVC: GET /api/attendance/employee/{employeeId} returns 2xx (AttendanceController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/attendance/employee/{employeeId}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "MockMVC: GET /api/attendance/employee/{employeeId}/range returns 2xx (AttendanceController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/attendance/employee/{employeeId}/range",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "MockMVC: GET /api/attendance/range returns 2xx (AttendanceController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/attendance/range",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "MockMVC: PUT /api/attendance/{id} returns 2xx (AttendanceController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/attendance/{id}",
+      "expectedStatus": 200,
+      "method": "PUT",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "MockMVC: DELETE /api/attendance/{id} returns 2xx (AttendanceController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/attendance/{id}",
+      "expectedStatus": 200,
+      "method": "DELETE",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "MockMVC: GET /api/attendance/employee/{employeeId}/summary returns 2xx (AttendanceController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/attendance/employee/{employeeId}/summary",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "MockMVC: POST /api/documents/ returns 2xx (DocumentController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/documents/",
+      "expectedStatus": 200,
+      "method": "POST",
+      "source_file": "DocumentController.java",
+      "controller": "DocumentController"
+    },
+    {
+      "name": "MockMVC: GET /api/documents/employee/{employeeId} returns 2xx (DocumentController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/documents/employee/{employeeId}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "DocumentController.java",
+      "controller": "DocumentController"
+    },
+    {
+      "name": "MockMVC: GET /api/documents/download/{id} returns 2xx (DocumentController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/documents/download/{id}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "DocumentController.java",
+      "controller": "DocumentController"
+    },
+    {
+      "name": "MockMVC: DELETE /api/documents/{id} returns 2xx (DocumentController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/documents/{id}",
+      "expectedStatus": 200,
+      "method": "DELETE",
+      "source_file": "DocumentController.java",
+      "controller": "DocumentController"
+    },
+    {
+      "name": "MockMVC: POST /api/employees/ returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/",
+      "expectedStatus": 200,
+      "method": "POST",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: GET /api/employees/{id} returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/{id}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: GET /api/employees/emp/{employeeId} returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/emp/{employeeId}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: GET /api/employees/ returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: GET /api/employees/department/{department} returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/department/{department}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: GET /api/employees/designation/{designation} returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/designation/{designation}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: GET /api/employees/search returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/search",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: PUT /api/employees/{id} returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/{id}",
+      "expectedStatus": 200,
+      "method": "PUT",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: PATCH /api/employees/{id}/status returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/{id}/status",
+      "expectedStatus": 200,
+      "method": "PATCH",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: DELETE /api/employees/{id} returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/{id}",
+      "expectedStatus": 200,
+      "method": "DELETE",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: GET /api/employees/stats/active-count returns 2xx (EmployeeController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/employees/stats/active-count",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController"
+    },
+    {
+      "name": "MockMVC: POST /api/kpis/ returns 2xx (KPIController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/kpis/",
+      "expectedStatus": 200,
+      "method": "POST",
+      "source_file": "KPIController.java",
+      "controller": "KPIController"
+    },
+    {
+      "name": "MockMVC: GET /api/kpis/{id} returns 2xx (KPIController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/kpis/{id}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "KPIController.java",
+      "controller": "KPIController"
+    },
+    {
+      "name": "MockMVC: GET /api/kpis/employee/{employeeId} returns 2xx (KPIController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/kpis/employee/{employeeId}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "KPIController.java",
+      "controller": "KPIController"
+    },
+    {
+      "name": "MockMVC: GET /api/kpis/active returns 2xx (KPIController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/kpis/active",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "KPIController.java",
+      "controller": "KPIController"
+    },
+    {
+      "name": "MockMVC: GET /api/kpis/frequency/{frequency} returns 2xx (KPIController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/kpis/frequency/{frequency}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "KPIController.java",
+      "controller": "KPIController"
+    },
+    {
+      "name": "MockMVC: PUT /api/kpis/{id} returns 2xx (KPIController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/kpis/{id}",
+      "expectedStatus": 200,
+      "method": "PUT",
+      "source_file": "KPIController.java",
+      "controller": "KPIController"
+    },
+    {
+      "name": "MockMVC: PATCH /api/kpis/{id}/progress returns 2xx (KPIController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/kpis/{id}/progress",
+      "expectedStatus": 200,
+      "method": "PATCH",
+      "source_file": "KPIController.java",
+      "controller": "KPIController"
+    },
+    {
+      "name": "MockMVC: DELETE /api/kpis/{id} returns 2xx (KPIController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/kpis/{id}",
+      "expectedStatus": 200,
+      "method": "DELETE",
+      "source_file": "KPIController.java",
+      "controller": "KPIController"
+    },
+    {
+      "name": "MockMVC: POST /api/leaves/ returns 2xx (LeaveController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/leaves/",
+      "expectedStatus": 200,
+      "method": "POST",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController"
+    },
+    {
+      "name": "MockMVC: PUT /api/leaves/{id}/approve returns 2xx (LeaveController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/leaves/{id}/approve",
+      "expectedStatus": 200,
+      "method": "PUT",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController"
+    },
+    {
+      "name": "MockMVC: GET /api/leaves/employee/{employeeId} returns 2xx (LeaveController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/leaves/employee/{employeeId}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController"
+    },
+    {
+      "name": "MockMVC: GET /api/leaves/status/{status} returns 2xx (LeaveController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/leaves/status/{status}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController"
+    },
+    {
+      "name": "MockMVC: GET /api/leaves/{id} returns 2xx (LeaveController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/leaves/{id}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController"
+    },
+    {
+      "name": "MockMVC: GET /api/leaves/employee/{employeeId}/balance/{year} returns 2xx (LeaveController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/leaves/employee/{employeeId}/balance/{year}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController"
+    },
+    {
+      "name": "MockMVC: POST /api/manager-feedback/ returns 2xx (ManagerFeedbackController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/manager-feedback/",
+      "expectedStatus": 200,
+      "method": "POST",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController"
+    },
+    {
+      "name": "MockMVC: GET /api/manager-feedback/{id} returns 2xx (ManagerFeedbackController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/manager-feedback/{id}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController"
+    },
+    {
+      "name": "MockMVC: GET /api/manager-feedback/employee/{employeeId} returns 2xx (ManagerFeedbackController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/manager-feedback/employee/{employeeId}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController"
+    },
+    {
+      "name": "MockMVC: GET /api/manager-feedback/manager/{managerId} returns 2xx (ManagerFeedbackController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/manager-feedback/manager/{managerId}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController"
+    },
+    {
+      "name": "MockMVC: GET /api/manager-feedback/type/{type} returns 2xx (ManagerFeedbackController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/manager-feedback/type/{type}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController"
+    },
+    {
+      "name": "MockMVC: GET /api/manager-feedback/employee/{employeeId}/category/{category} returns 2xx (ManagerFeedbackController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/manager-feedback/employee/{employeeId}/category/{category}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController"
+    },
+    {
+      "name": "MockMVC: PUT /api/manager-feedback/{id} returns 2xx (ManagerFeedbackController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/manager-feedback/{id}",
+      "expectedStatus": 200,
+      "method": "PUT",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController"
+    },
+    {
+      "name": "MockMVC: DELETE /api/manager-feedback/{id} returns 2xx (ManagerFeedbackController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/manager-feedback/{id}",
+      "expectedStatus": 200,
+      "method": "DELETE",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController"
+    },
+    {
+      "name": "MockMVC: POST /api/performance-goals/ returns 2xx (PerformanceGoalController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/performance-goals/",
+      "expectedStatus": 200,
+      "method": "POST",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController"
+    },
+    {
+      "name": "MockMVC: GET /api/performance-goals/{id} returns 2xx (PerformanceGoalController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/performance-goals/{id}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController"
+    },
+    {
+      "name": "MockMVC: GET /api/performance-goals/employee/{employeeId} returns 2xx (PerformanceGoalController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/performance-goals/employee/{employeeId}",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController"
+    },
+    {
+      "name": "MockMVC: GET /api/performance-goals/ returns 2xx (PerformanceGoalController)",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/api/performance-goals/",
+      "expectedStatus": 200,
+      "method": "GET",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController"
+    }
+  ]
+}

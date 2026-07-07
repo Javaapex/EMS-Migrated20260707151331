@@ -1,0 +1,648 @@
+{
+  "applicationType": "SPRING_BOOT_REST_API",
+  "frameworkSignals": {
+    "springBoot": true,
+    "restController": true,
+    "mvcController": false,
+    "uiFramework": null,
+    "hasUi": false,
+    "legacyEnterprise": false,
+    "openApiSpec": null,
+    "springBootPackage": "com.employee.system"
+  },
+  "recommendedFunctionalTools": [
+    "MOCK_MVC"
+  ],
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/api/attendance/",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/{id}",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/employee/{employeeId}/date",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/employee/{employeeId}",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/employee/{employeeId}/range",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/range",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/attendance/{id}",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/attendance/{id}",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/attendance/employee/{employeeId}/summary",
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/documents/",
+      "source_file": "DocumentController.java",
+      "controller": "DocumentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/documents/employee/{employeeId}",
+      "source_file": "DocumentController.java",
+      "controller": "DocumentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/documents/download/{id}",
+      "source_file": "DocumentController.java",
+      "controller": "DocumentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/documents/{id}",
+      "source_file": "DocumentController.java",
+      "controller": "DocumentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/employees/",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/employees/{id}",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/employees/emp/{employeeId}",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/employees/",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/employees/department/{department}",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/employees/designation/{designation}",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/employees/search",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/employees/{id}",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/employees/{id}/status",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/employees/{id}",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/employees/stats/active-count",
+      "source_file": "EmployeeController.java",
+      "controller": "EmployeeController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/kpis/",
+      "source_file": "KPIController.java",
+      "controller": "KPIController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/kpis/{id}",
+      "source_file": "KPIController.java",
+      "controller": "KPIController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/kpis/employee/{employeeId}",
+      "source_file": "KPIController.java",
+      "controller": "KPIController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/kpis/active",
+      "source_file": "KPIController.java",
+      "controller": "KPIController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/kpis/frequency/{frequency}",
+      "source_file": "KPIController.java",
+      "controller": "KPIController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/kpis/{id}",
+      "source_file": "KPIController.java",
+      "controller": "KPIController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/kpis/{id}/progress",
+      "source_file": "KPIController.java",
+      "controller": "KPIController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/kpis/{id}",
+      "source_file": "KPIController.java",
+      "controller": "KPIController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/leaves/",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/leaves/{id}/approve",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/leaves/employee/{employeeId}",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/leaves/status/{status}",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/leaves/{id}",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/leaves/employee/{employeeId}/balance/{year}",
+      "source_file": "LeaveController.java",
+      "controller": "LeaveController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/manager-feedback/",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/manager-feedback/{id}",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/manager-feedback/employee/{employeeId}",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/manager-feedback/manager/{managerId}",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/manager-feedback/type/{type}",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/manager-feedback/employee/{employeeId}/category/{category}",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/manager-feedback/{id}",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/manager-feedback/{id}",
+      "source_file": "ManagerFeedbackController.java",
+      "controller": "ManagerFeedbackController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/performance-goals/",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/performance-goals/{id}",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/performance-goals/employee/{employeeId}",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/performance-goals/",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/performance-goals/status/{status}",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/performance-goals/{id}",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/performance-goals/{id}/progress",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/performance-goals/{id}",
+      "source_file": "PerformanceGoalController.java",
+      "controller": "PerformanceGoalController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/performance-reviews/",
+      "source_file": "PerformanceReviewController.java",
+      "controller": "PerformanceReviewController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/performance-reviews/{id}",
+      "source_file": "PerformanceReviewController.java",
+      "controller": "PerformanceReviewController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/performance-reviews/employee/{employeeId}",
+      "source_file": "PerformanceReviewController.java",
+      "controller": "PerformanceReviewController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/performance-reviews/manager/{managerId}",
+      "source_file": "PerformanceReviewController.java",
+      "controller": "PerformanceReviewController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/performance-reviews/period/{period}",
+      "source_file": "PerformanceReviewController.java",
+      "controller": "PerformanceReviewController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/performance-reviews/{id}",
+      "source_file": "PerformanceReviewController.java",
+      "controller": "PerformanceReviewController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/performance-reviews/{id}",
+      "source_file": "PerformanceReviewController.java",
+      "controller": "PerformanceReviewController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/rating-scales/{id}",
+      "source_file": "RatingScaleController.java",
+      "controller": "RatingScaleController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/rating-scales/value/{value}",
+      "source_file": "RatingScaleController.java",
+      "controller": "RatingScaleController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/rating-scales/active",
+      "source_file": "RatingScaleController.java",
+      "controller": "RatingScaleController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/rating-scales/",
+      "source_file": "RatingScaleController.java",
+      "controller": "RatingScaleController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/rating-scales/",
+      "source_file": "RatingScaleController.java",
+      "controller": "RatingScaleController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/rating-scales/{id}",
+      "source_file": "RatingScaleController.java",
+      "controller": "RatingScaleController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/rating-scales/{id}",
+      "source_file": "RatingScaleController.java",
+      "controller": "RatingScaleController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/salary/",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/salary/{id}",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/salary/employee/{employeeId}/month",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/salary/employee/{employeeId}",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/salary/employee/{employeeId}/annual",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/salary/pending",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/salary/paid",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/salary/{id}",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/salary/{id}/pay",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/salary/{id}",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/salary/stats/total-paid",
+      "source_file": "SalaryController.java",
+      "controller": "SalaryController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/self-assessments/",
+      "source_file": "SelfAssessmentController.java",
+      "controller": "SelfAssessmentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/self-assessments/{id}",
+      "source_file": "SelfAssessmentController.java",
+      "controller": "SelfAssessmentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/self-assessments/employee/{employeeId}",
+      "source_file": "SelfAssessmentController.java",
+      "controller": "SelfAssessmentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/self-assessments/period/{period}",
+      "source_file": "SelfAssessmentController.java",
+      "controller": "SelfAssessmentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/self-assessments/status/{status}",
+      "source_file": "SelfAssessmentController.java",
+      "controller": "SelfAssessmentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/self-assessments/{id}",
+      "source_file": "SelfAssessmentController.java",
+      "controller": "SelfAssessmentController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/self-assessments/{id}",
+      "source_file": "SelfAssessmentController.java",
+      "controller": "SelfAssessmentController",
+      "route_type": "rest_api"
+    }
+  ],
+  "uiRoutes": [],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 56168,
+    "baseUrl": "http://localhost:56168"
+  },
+  "_existing_tests_for_validation": {
+    "MOCK_MVC": [
+      "src/test/java/com/employee/system/MigrationSmokeTest.java",
+      "src/test/java/com/employee/system/SystemApplicationTests.java",
+      "src/test/java/com/employee/system/controller/AttendanceControllerTest.java",
+      "src/test/java/com/employee/system/controller/DocumentControllerTest.java",
+      "src/test/java/com/employee/system/controller/EmployeeControllerTest.java",
+      "src/test/java/com/employee/system/controller/KPIControllerTest.java",
+      "src/test/java/com/employee/system/controller/LeaveControllerTest.java",
+      "src/test/java/com/employee/system/controller/ManagerFeedbackControllerTest.java",
+      "src/test/java/com/employee/system/controller/PerformanceGoalControllerTest.java",
+      "src/test/java/com/employee/system/controller/PerformanceReviewControllerTest.java",
+      "src/test/java/com/employee/system/controller/RatingScaleControllerTest.java",
+      "src/test/java/com/employee/system/controller/SalaryControllerTest.java",
+      "src/test/java/com/employee/system/controller/SelfAssessmentControllerTest.java",
+      "src/test/java/com/employee/system/exception/GlobalExceptionHandlerTest.java",
+      "src/test/java/com/employee/system/repository/AttendanceRepositoryTest.java",
+      "src/test/java/com/employee/system/repository/DocumentRepositoryTest.java",
+      "src/test/java/com/employee/system/repository/EmployeeRepositoryTest.java"
+    ]
+  }
+}
